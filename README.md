@@ -25,12 +25,31 @@ Synapse Infra demonstrates a workflow for recovering archived PLY meshes, LAS po
 - [Technical note](TECHNICAL_NOTE.md)
 - [Case-study catalog](catalog.json)
 - [Browser and compression validation](validation_summary.json)
+- [34-asset converter regression report](converter_validation.json)
+- [Conversion CLI and usage instructions](converter/README.md)
+- [Web3D viewer source](viewer/)
+- [Example spatial-sector manifests](examples/manifests/)
+- [Citation metadata](CITATION.cff)
+
+## Quick start
+
+Use Python 3.9 or later and install the dependencies in an isolated environment:
+
+```sh
+cd converter
+python -m pip install -r requirements.txt
+python convert.py --help
+```
+
+The conversion CLI accepts the inspected binary PLY archive layout and uncompressed LAS point format 2. See the converter README for example commands, supported inputs and limitations. The viewer requires compatible model GLBs, manifests, JPEG atlases and the brand asset; the code-only repository is not a self-contained demonstration.
+
+**Research keywords:** UAV photogrammetry, reality capture, Web3D, glTF, point clouds, mesh processing, texture mapping, digital preservation, reproducible research, architectural documentation.
 
 ## Scope and availability
 
 The five historical surveys cover educational and institutional architecture, industrial reality capture and grain-storage infrastructure. They illustrate methods transferable to cultural heritage digitization; they are not claimed to be designated heritage sites.
 
-This repository contains research documentation and is being populated with the viewer and parameterized conversion code. The original survey archives, model GLBs, photographic atlases and institutional brand assets are excluded. The full interactive demonstration is a separate distribution; public hosting and a Zenodo DOI are pending.
+This repository contains the research documentation, actual viewer source with its pinned Three.js dependency, and parameterized conversion code. The original survey archives, model GLBs, photographic atlases and institutional brand assets are excluded. The full interactive demonstration is a separate distribution; public hosting and a Zenodo DOI are pending.
 
 The converter's real-data regression used an existing Windows/QGIS Python environment. Cross-platform and independent clean-environment testing remain pending. Clustering cell size is not survey accuracy or GSD. Sector selection is manual, not automatic distance-based LOD; industrial detail coverage is partial.
 

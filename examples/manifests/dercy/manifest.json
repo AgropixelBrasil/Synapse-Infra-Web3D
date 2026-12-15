@@ -1,0 +1,1091 @@
+{
+  "site": "dercy",
+  "source_faces": 7154892,
+  "tiles": [
+    {
+      "file": "detail/dercy/tile_00_01_00.glb",
+      "label": "Sector 01-02 / 1",
+      "faces": 7920,
+      "bytes": 187280,
+      "bounds": [
+        [
+          -296.493896484375,
+          -22.525035858154297,
+          -141.4354248046875
+        ],
+        [
+          -226.74203491210938,
+          -13.855598449707031,
+          -88.05732727050781
+        ]
+      ],
+      "texture_pages": [
+        "atlas_01.jpg",
+        "atlas_02.jpg",
+        "atlas_03.jpg",
+        "atlas_04.jpg",
+        "atlas_05.jpg"
+      ]
+    },
+    {
+      "file": "detail/dercy/tile_00_02_00.glb",
+      "label": "Sector 01-03 / 1",
+      "faces": 51381,
+      "bytes": 1173424,
+      "bounds": [
+        [
+          -347.49688720703125,
+          -23.076440811157227,
+          -92.34098815917969
+        ],
+        [
+          -226.5626220703125,
+          -11.095986366271973,
+          31.02825927734375
+        ]
+      ],
+      "texture_pages": [
+        "atlas_00.jpg",
+        "atlas_01.jpg",
+        "atlas_02.jpg",
+        "atlas_03.jpg",
+        "atlas_05.jpg",
+        "atlas_07.jpg",
+        "atlas_08.jpg"
+      ]
+    },
+    {
+      "file": "detail/dercy/tile_00_03_00.glb",
+      "label": "Sector 01-04 / 1",
+      "faces": 16069,
+      "bytes": 376772,
+      "bounds": [
+        [
+          -293.8770751953125,
+          -20.54534912109375,
+          28.158992767333984
+        ],
+        [
+          -226.67330932617188,
+          -11.27440071105957,
+          119.16968536376953
+        ]
+      ],
+      "texture_pages": [
+        "atlas_00.jpg",
+        "atlas_01.jpg",
+        "atlas_02.jpg",
+        "atlas_03.jpg",
+        "atlas_04.jpg",
+        "atlas_05.jpg",
+        "atlas_07.jpg",
+        "atlas_08.jpg"
+      ]
+    },
+    {
+      "file": "detail/dercy/tile_01_00_00.glb",
+      "label": "Sector 02-01 / 1",
+      "faces": 123,
+      "bytes": 6468,
+      "bounds": [
+        [
+          -132.22950744628906,
+          -21.27718734741211,
+          -228.69058227539062
+        ],
+        [
+          -105.84963989257812,
+          -12.95079517364502,
+          -208.7241668701172
+        ]
+      ],
+      "texture_pages": [
+        "atlas_02.jpg",
+        "atlas_04.jpg",
+        "atlas_05.jpg"
+      ]
+    },
+    {
+      "file": "detail/dercy/tile_01_01_00.glb",
+      "label": "Sector 02-02 / 1",
+      "faces": 73219,
+      "bytes": 1706628,
+      "bounds": [
+        [
+          -228.2676239013672,
+          -22.121871948242188,
+          -212.06056213378906
+        ],
+        [
+          -106.07472229003906,
+          -9.22965145111084,
+          -89.06151580810547
+        ]
+      ],
+      "texture_pages": [
+        "atlas_00.jpg",
+        "atlas_01.jpg",
+        "atlas_02.jpg",
+        "atlas_03.jpg",
+        "atlas_04.jpg",
+        "atlas_05.jpg",
+        "atlas_06.jpg",
+        "atlas_07.jpg",
+        "atlas_08.jpg"
+      ]
+    },
+    {
+      "file": "detail/dercy/tile_01_02_00.glb",
+      "label": "Sector 02-03 / 1",
+      "faces": 207443,
+      "bytes": 4778016,
+      "bounds": [
+        [
+          -228.2490692138672,
+          -21.408449172973633,
+          -91.4836654663086
+        ],
+        [
+          -107.22126007080078,
+          23.076440811157227,
+          30.381914138793945
+        ]
+      ],
+      "texture_pages": [
+        "atlas_00.jpg",
+        "atlas_01.jpg",
+        "atlas_02.jpg",
+        "atlas_03.jpg",
+        "atlas_04.jpg",
+        "atlas_05.jpg",
+        "atlas_06.jpg",
+        "atlas_07.jpg",
+        "atlas_08.jpg"
+      ]
+    },
+    {
+      "file": "detail/dercy/tile_01_02_01.glb",
+      "label": "Sector 02-03 / 2",
+      "faces": 207442,
+      "bytes": 4778884,
+      "bounds": [
+        [
+          -228.4033660888672,
+          -20.866962432861328,
+          -91.03556060791016
+        ],
+        [
+          -107.12706756591797,
+          -8.925238609313965,
+          31.340702056884766
+        ]
+      ],
+      "texture_pages": [
+        "atlas_00.jpg",
+        "atlas_01.jpg",
+        "atlas_02.jpg",
+        "atlas_03.jpg",
+        "atlas_04.jpg",
+        "atlas_05.jpg",
+        "atlas_06.jpg",
+        "atlas_07.jpg",
+        "atlas_08.jpg"
+      ]
+    },
+    {
+      "file": "detail/dercy/tile_01_03_00.glb",
+      "label": "Sector 02-04 / 1",
+      "faces": 149821,
+      "bytes": 3476696,
+      "bounds": [
+        [
+          -228.7598419189453,
+          -19.781452178955078,
+          28.612890243530273
+        ],
+        [
+          -106.913818359375,
+          -6.0244245529174805,
+          152.28440856933594
+        ]
+      ],
+      "texture_pages": [
+        "atlas_00.jpg",
+        "atlas_01.jpg",
+        "atlas_02.jpg",
+        "atlas_03.jpg",
+        "atlas_04.jpg",
+        "atlas_05.jpg",
+        "atlas_06.jpg",
+        "atlas_07.jpg",
+        "atlas_08.jpg"
+      ]
+    },
+    {
+      "file": "detail/dercy/tile_01_04_00.glb",
+      "label": "Sector 02-05 / 1",
+      "faces": 16173,
+      "bytes": 382628,
+      "bounds": [
+        [
+          -190.9124755859375,
+          -18.815170288085938,
+          147.21432495117188
+        ],
+        [
+          -106.355712890625,
+          0.2094261199235916,
+          235.2950897216797
+        ]
+      ],
+      "texture_pages": [
+        "atlas_00.jpg",
+        "atlas_01.jpg",
+        "atlas_02.jpg",
+        "atlas_03.jpg",
+        "atlas_04.jpg",
+        "atlas_05.jpg",
+        "atlas_06.jpg",
+        "atlas_07.jpg",
+        "atlas_08.jpg"
+      ]
+    },
+    {
+      "file": "detail/dercy/tile_02_00_00.glb",
+      "label": "Sector 03-01 / 1",
+      "faces": 63661,
+      "bytes": 1473176,
+      "bounds": [
+        [
+          -109.08606719970703,
+          -20.910306930541992,
+          -317.2608947753906
+        ],
+        [
+          13.682662963867188,
+          -0.8992131948471069,
+          -208.1062774658203
+        ]
+      ],
+      "texture_pages": [
+        "atlas_00.jpg",
+        "atlas_01.jpg",
+        "atlas_02.jpg",
+        "atlas_03.jpg",
+        "atlas_04.jpg",
+        "atlas_05.jpg",
+        "atlas_06.jpg",
+        "atlas_07.jpg",
+        "atlas_08.jpg"
+      ]
+    },
+    {
+      "file": "detail/dercy/tile_02_01_00.glb",
+      "label": "Sector 03-02 / 1",
+      "faces": 280130,
+      "bytes": 6468644,
+      "bounds": [
+        [
+          -108.91847229003906,
+          -21.560457229614258,
+          -212.2207489013672
+        ],
+        [
+          12.992558479309082,
+          -7.721808433532715,
+          -89.86719512939453
+        ]
+      ],
+      "texture_pages": [
+        "atlas_00.jpg",
+        "atlas_01.jpg",
+        "atlas_02.jpg",
+        "atlas_03.jpg",
+        "atlas_04.jpg",
+        "atlas_05.jpg",
+        "atlas_06.jpg",
+        "atlas_07.jpg",
+        "atlas_08.jpg"
+      ]
+    },
+    {
+      "file": "detail/dercy/tile_02_01_01.glb",
+      "label": "Sector 03-02 / 2",
+      "faces": 280129,
+      "bytes": 6541752,
+      "bounds": [
+        [
+          -108.00863647460938,
+          -20.504518508911133,
+          -197.94210815429688
+        ],
+        [
+          12.850515365600586,
+          -8.86205005645752,
+          -89.7471694946289
+        ]
+      ],
+      "texture_pages": [
+        "atlas_01.jpg",
+        "atlas_02.jpg",
+        "atlas_03.jpg",
+        "atlas_04.jpg",
+        "atlas_05.jpg",
+        "atlas_06.jpg",
+        "atlas_07.jpg",
+        "atlas_08.jpg"
+      ]
+    },
+    {
+      "file": "detail/dercy/tile_02_02_00.glb",
+      "label": "Sector 03-03 / 1",
+      "faces": 397366,
+      "bytes": 9220284,
+      "bounds": [
+        [
+          -86.98072814941406,
+          -18.857885360717773,
+          -65.31173706054688
+        ],
+        [
+          12.674393653869629,
+          -5.663895130157471,
+          30.13825225830078
+        ]
+      ],
+      "texture_pages": [
+        "atlas_00.jpg",
+        "atlas_03.jpg",
+        "atlas_04.jpg",
+        "atlas_05.jpg",
+        "atlas_06.jpg",
+        "atlas_07.jpg",
+        "atlas_08.jpg"
+      ]
+    },
+    {
+      "file": "detail/dercy/tile_02_02_01.glb",
+      "label": "Sector 03-03 / 2",
+      "faces": 397366,
+      "bytes": 9278336,
+      "bounds": [
+        [
+          -107.84770202636719,
+          -19.898611068725586,
+          -90.95037841796875
+        ],
+        [
+          12.999543190002441,
+          -2.6978275775909424,
+          30.139667510986328
+        ]
+      ],
+      "texture_pages": [
+        "atlas_00.jpg",
+        "atlas_01.jpg",
+        "atlas_03.jpg",
+        "atlas_04.jpg",
+        "atlas_05.jpg",
+        "atlas_06.jpg",
+        "atlas_07.jpg",
+        "atlas_08.jpg"
+      ]
+    },
+    {
+      "file": "detail/dercy/tile_02_02_02.glb",
+      "label": "Sector 03-03 / 3",
+      "faces": 397366,
+      "bytes": 9203820,
+      "bounds": [
+        [
+          -107.70467376708984,
+          -19.643632888793945,
+          -90.79771423339844
+        ],
+        [
+          -10.376238822937012,
+          -8.118090629577637,
+          30.360328674316406
+        ]
+      ],
+      "texture_pages": [
+        "atlas_00.jpg",
+        "atlas_01.jpg",
+        "atlas_03.jpg",
+        "atlas_04.jpg",
+        "atlas_05.jpg",
+        "atlas_06.jpg",
+        "atlas_07.jpg",
+        "atlas_08.jpg"
+      ]
+    },
+    {
+      "file": "detail/dercy/tile_02_03_00.glb",
+      "label": "Sector 03-04 / 1",
+      "faces": 359025,
+      "bytes": 8285396,
+      "bounds": [
+        [
+          -58.34257507324219,
+          -20.19517707824707,
+          29.151840209960938
+        ],
+        [
+          12.760115623474121,
+          -6.351825714111328,
+          126.94825744628906
+        ]
+      ],
+      "texture_pages": [
+        "atlas_03.jpg",
+        "atlas_04.jpg",
+        "atlas_05.jpg",
+        "atlas_06.jpg",
+        "atlas_07.jpg",
+        "atlas_08.jpg"
+      ]
+    },
+    {
+      "file": "detail/dercy/tile_02_03_01.glb",
+      "label": "Sector 03-04 / 2",
+      "faces": 359025,
+      "bytes": 8353456,
+      "bounds": [
+        [
+          -108.13697052001953,
+          -18.659034729003906,
+          29.155838012695312
+        ],
+        [
+          12.77898120880127,
+          -7.905166149139404,
+          150.43252563476562
+        ]
+      ],
+      "texture_pages": [
+        "atlas_00.jpg",
+        "atlas_02.jpg",
+        "atlas_03.jpg",
+        "atlas_04.jpg",
+        "atlas_05.jpg",
+        "atlas_06.jpg",
+        "atlas_07.jpg",
+        "atlas_08.jpg"
+      ]
+    },
+    {
+      "file": "detail/dercy/tile_02_03_02.glb",
+      "label": "Sector 03-04 / 3",
+      "faces": 359025,
+      "bytes": 8348040,
+      "bounds": [
+        [
+          -107.67758178710938,
+          -18.239147186279297,
+          29.309770584106445
+        ],
+        [
+          11.049697875976562,
+          -5.967632293701172,
+          151.06344604492188
+        ]
+      ],
+      "texture_pages": [
+        "atlas_02.jpg",
+        "atlas_03.jpg",
+        "atlas_04.jpg",
+        "atlas_05.jpg",
+        "atlas_06.jpg",
+        "atlas_07.jpg",
+        "atlas_08.jpg"
+      ]
+    },
+    {
+      "file": "detail/dercy/tile_02_04_00.glb",
+      "label": "Sector 03-05 / 1",
+      "faces": 141965,
+      "bytes": 3299888,
+      "bounds": [
+        [
+          -108.97246551513672,
+          -17.442214965820312,
+          148.73440551757812
+        ],
+        [
+          13.267728805541992,
+          -2.2077324390411377,
+          271.70904541015625
+        ]
+      ],
+      "texture_pages": [
+        "atlas_00.jpg",
+        "atlas_01.jpg",
+        "atlas_02.jpg",
+        "atlas_03.jpg",
+        "atlas_04.jpg",
+        "atlas_05.jpg",
+        "atlas_06.jpg",
+        "atlas_07.jpg",
+        "atlas_08.jpg"
+      ]
+    },
+    {
+      "file": "detail/dercy/tile_02_05_00.glb",
+      "label": "Sector 03-06 / 1",
+      "faces": 8134,
+      "bytes": 190920,
+      "bounds": [
+        [
+          -77.9141845703125,
+          -15.9313383102417,
+          268.1572570800781
+        ],
+        [
+          14.359537124633789,
+          0.6724738478660583,
+          330.3077697753906
+        ]
+      ],
+      "texture_pages": [
+        "atlas_00.jpg",
+        "atlas_01.jpg",
+        "atlas_02.jpg",
+        "atlas_04.jpg",
+        "atlas_05.jpg",
+        "atlas_08.jpg"
+      ]
+    },
+    {
+      "file": "detail/dercy/tile_03_00_00.glb",
+      "label": "Sector 04-01 / 1",
+      "faces": 63491,
+      "bytes": 1472464,
+      "bounds": [
+        [
+          11.448302268981934,
+          -19.07131004333496,
+          -330.3077697753906
+        ],
+        [
+          133.15554809570312,
+          6.7444748878479,
+          -208.7838134765625
+        ]
+      ],
+      "texture_pages": [
+        "atlas_00.jpg",
+        "atlas_01.jpg",
+        "atlas_02.jpg",
+        "atlas_03.jpg",
+        "atlas_04.jpg",
+        "atlas_05.jpg",
+        "atlas_06.jpg",
+        "atlas_07.jpg",
+        "atlas_08.jpg"
+      ]
+    },
+    {
+      "file": "detail/dercy/tile_03_01_00.glb",
+      "label": "Sector 04-02 / 1",
+      "faces": 235311,
+      "bytes": 5438804,
+      "bounds": [
+        [
+          12.169659614562988,
+          -19.185956954956055,
+          -211.52427673339844
+        ],
+        [
+          133.60023498535156,
+          -4.87902307510376,
+          -89.84477233886719
+        ]
+      ],
+      "texture_pages": [
+        "atlas_00.jpg",
+        "atlas_01.jpg",
+        "atlas_02.jpg",
+        "atlas_03.jpg",
+        "atlas_04.jpg",
+        "atlas_05.jpg",
+        "atlas_06.jpg",
+        "atlas_07.jpg",
+        "atlas_08.jpg"
+      ]
+    },
+    {
+      "file": "detail/dercy/tile_03_01_01.glb",
+      "label": "Sector 04-02 / 2",
+      "faces": 235310,
+      "bytes": 5473436,
+      "bounds": [
+        [
+          12.012337684631348,
+          -19.21244239807129,
+          -210.92440795898438
+        ],
+        [
+          133.31619262695312,
+          -10.358665466308594,
+          -89.50452423095703
+        ]
+      ],
+      "texture_pages": [
+        "atlas_01.jpg",
+        "atlas_02.jpg",
+        "atlas_03.jpg",
+        "atlas_04.jpg",
+        "atlas_05.jpg",
+        "atlas_06.jpg",
+        "atlas_07.jpg",
+        "atlas_08.jpg"
+      ]
+    },
+    {
+      "file": "detail/dercy/tile_03_02_00.glb",
+      "label": "Sector 04-03 / 1",
+      "faces": 318150,
+      "bytes": 7403520,
+      "bounds": [
+        [
+          12.125612258911133,
+          -17.6452579498291,
+          -90.69657135009766
+        ],
+        [
+          94.32192993164062,
+          -5.679172039031982,
+          29.855716705322266
+        ]
+      ],
+      "texture_pages": [
+        "atlas_02.jpg",
+        "atlas_03.jpg",
+        "atlas_04.jpg",
+        "atlas_05.jpg",
+        "atlas_06.jpg",
+        "atlas_07.jpg",
+        "atlas_08.jpg"
+      ]
+    },
+    {
+      "file": "detail/dercy/tile_03_02_01.glb",
+      "label": "Sector 04-03 / 2",
+      "faces": 318150,
+      "bytes": 7414456,
+      "bounds": [
+        [
+          12.219381332397461,
+          -18.174007415771484,
+          -90.59589385986328
+        ],
+        [
+          122.37201690673828,
+          -5.7214179039001465,
+          -2.4060373306274414
+        ]
+      ],
+      "texture_pages": [
+        "atlas_02.jpg",
+        "atlas_03.jpg",
+        "atlas_04.jpg",
+        "atlas_05.jpg",
+        "atlas_06.jpg",
+        "atlas_07.jpg",
+        "atlas_08.jpg"
+      ]
+    },
+    {
+      "file": "detail/dercy/tile_03_02_02.glb",
+      "label": "Sector 04-03 / 3",
+      "faces": 318150,
+      "bytes": 7410356,
+      "bounds": [
+        [
+          11.970959663391113,
+          -18.156204223632812,
+          -90.99878692626953
+        ],
+        [
+          133.54852294921875,
+          -5.883816719055176,
+          21.60038185119629
+        ]
+      ],
+      "texture_pages": [
+        "atlas_02.jpg",
+        "atlas_03.jpg",
+        "atlas_04.jpg",
+        "atlas_05.jpg",
+        "atlas_06.jpg",
+        "atlas_07.jpg",
+        "atlas_08.jpg"
+      ]
+    },
+    {
+      "file": "detail/dercy/tile_03_02_03.glb",
+      "label": "Sector 04-03 / 4",
+      "faces": 318150,
+      "bytes": 7390552,
+      "bounds": [
+        [
+          12.23548698425293,
+          -18.055696487426758,
+          -90.5001220703125
+        ],
+        [
+          132.87693786621094,
+          -4.094070911407471,
+          30.27214813232422
+        ]
+      ],
+      "texture_pages": [
+        "atlas_03.jpg",
+        "atlas_04.jpg",
+        "atlas_05.jpg",
+        "atlas_06.jpg",
+        "atlas_07.jpg",
+        "atlas_08.jpg"
+      ]
+    },
+    {
+      "file": "detail/dercy/tile_03_03_00.glb",
+      "label": "Sector 04-04 / 1",
+      "faces": 332549,
+      "bytes": 7644756,
+      "bounds": [
+        [
+          12.334758758544922,
+          -16.624460220336914,
+          28.28856086730957
+        ],
+        [
+          133.08746337890625,
+          -5.985659122467041,
+          150.697509765625
+        ]
+      ],
+      "texture_pages": [
+        "atlas_00.jpg",
+        "atlas_01.jpg",
+        "atlas_02.jpg",
+        "atlas_03.jpg",
+        "atlas_04.jpg",
+        "atlas_05.jpg",
+        "atlas_06.jpg",
+        "atlas_07.jpg",
+        "atlas_08.jpg"
+      ]
+    },
+    {
+      "file": "detail/dercy/tile_03_03_01.glb",
+      "label": "Sector 04-04 / 2",
+      "faces": 332549,
+      "bytes": 7695848,
+      "bounds": [
+        [
+          12.280823707580566,
+          -16.844514846801758,
+          29.244243621826172
+        ],
+        [
+          107.08972930908203,
+          -5.645551681518555,
+          144.05331420898438
+        ]
+      ],
+      "texture_pages": [
+        "atlas_02.jpg",
+        "atlas_03.jpg",
+        "atlas_04.jpg",
+        "atlas_05.jpg",
+        "atlas_06.jpg",
+        "atlas_07.jpg",
+        "atlas_08.jpg"
+      ]
+    },
+    {
+      "file": "detail/dercy/tile_03_03_02.glb",
+      "label": "Sector 04-04 / 3",
+      "faces": 332549,
+      "bytes": 7692768,
+      "bounds": [
+        [
+          12.156685829162598,
+          -20.441984176635742,
+          29.558866500854492
+        ],
+        [
+          87.9156494140625,
+          -7.873104095458984,
+          149.99974060058594
+        ]
+      ],
+      "texture_pages": [
+        "atlas_02.jpg",
+        "atlas_03.jpg",
+        "atlas_04.jpg",
+        "atlas_05.jpg",
+        "atlas_06.jpg",
+        "atlas_07.jpg",
+        "atlas_08.jpg"
+      ]
+    },
+    {
+      "file": "detail/dercy/tile_03_04_00.glb",
+      "label": "Sector 04-05 / 1",
+      "faces": 111724,
+      "bytes": 2558664,
+      "bounds": [
+        [
+          11.830608367919922,
+          -16.238117218017578,
+          148.88636779785156
+        ],
+        [
+          136.0493927001953,
+          9.731467247009277,
+          272.0809326171875
+        ]
+      ],
+      "texture_pages": [
+        "atlas_00.jpg",
+        "atlas_01.jpg",
+        "atlas_02.jpg",
+        "atlas_03.jpg",
+        "atlas_04.jpg",
+        "atlas_05.jpg",
+        "atlas_06.jpg",
+        "atlas_07.jpg",
+        "atlas_08.jpg"
+      ]
+    },
+    {
+      "file": "detail/dercy/tile_03_05_00.glb",
+      "label": "Sector 04-06 / 1",
+      "faces": 9369,
+      "bytes": 221600,
+      "bounds": [
+        [
+          11.24862289428711,
+          -15.156170845031738,
+          267.7367248535156
+        ],
+        [
+          84.70703125,
+          1.0053154230117798,
+          326.4441833496094
+        ]
+      ],
+      "texture_pages": [
+        "atlas_00.jpg",
+        "atlas_01.jpg",
+        "atlas_02.jpg",
+        "atlas_03.jpg",
+        "atlas_04.jpg",
+        "atlas_06.jpg",
+        "atlas_07.jpg"
+      ]
+    },
+    {
+      "file": "detail/dercy/tile_04_00_00.glb",
+      "label": "Sector 05-01 / 1",
+      "faces": 530,
+      "bytes": 17752,
+      "bounds": [
+        [
+          131.70840454101562,
+          -17.3128719329834,
+          -231.53683471679688
+        ],
+        [
+          148.88758850097656,
+          -0.7335671782493591,
+          -208.47015380859375
+        ]
+      ],
+      "texture_pages": [
+        "atlas_01.jpg",
+        "atlas_02.jpg",
+        "atlas_04.jpg",
+        "atlas_05.jpg",
+        "atlas_07.jpg"
+      ]
+    },
+    {
+      "file": "detail/dercy/tile_04_01_00.glb",
+      "label": "Sector 05-02 / 1",
+      "faces": 33768,
+      "bytes": 783352,
+      "bounds": [
+        [
+          131.06748962402344,
+          -17.602170944213867,
+          -211.6480255126953
+        ],
+        [
+          241.87574768066406,
+          7.29969596862793,
+          -88.3395004272461
+        ]
+      ],
+      "texture_pages": [
+        "atlas_00.jpg",
+        "atlas_01.jpg",
+        "atlas_02.jpg",
+        "atlas_03.jpg",
+        "atlas_04.jpg",
+        "atlas_05.jpg",
+        "atlas_06.jpg",
+        "atlas_07.jpg",
+        "atlas_08.jpg"
+      ]
+    },
+    {
+      "file": "detail/dercy/tile_04_02_00.glb",
+      "label": "Sector 05-03 / 1",
+      "faces": 245796,
+      "bytes": 5668216,
+      "bounds": [
+        [
+          131.30621337890625,
+          -19.04759407043457,
+          -92.38805389404297
+        ],
+        [
+          255.81787109375,
+          6.310557842254639,
+          31.65338134765625
+        ]
+      ],
+      "texture_pages": [
+        "atlas_00.jpg",
+        "atlas_01.jpg",
+        "atlas_02.jpg",
+        "atlas_03.jpg",
+        "atlas_04.jpg",
+        "atlas_05.jpg",
+        "atlas_06.jpg",
+        "atlas_07.jpg",
+        "atlas_08.jpg"
+      ]
+    },
+    {
+      "file": "detail/dercy/tile_04_03_00.glb",
+      "label": "Sector 05-04 / 1",
+      "faces": 132799,
+      "bytes": 3079396,
+      "bounds": [
+        [
+          131.5795135498047,
+          -15.50567626953125,
+          27.472028732299805
+        ],
+        [
+          253.95083618164062,
+          7.859534740447998,
+          151.34799194335938
+        ]
+      ],
+      "texture_pages": [
+        "atlas_00.jpg",
+        "atlas_01.jpg",
+        "atlas_02.jpg",
+        "atlas_03.jpg",
+        "atlas_04.jpg",
+        "atlas_05.jpg",
+        "atlas_06.jpg",
+        "atlas_07.jpg",
+        "atlas_08.jpg"
+      ]
+    },
+    {
+      "file": "detail/dercy/tile_04_04_00.glb",
+      "label": "Sector 05-05 / 1",
+      "faces": 15498,
+      "bytes": 362764,
+      "bounds": [
+        [
+          129.49069213867188,
+          -14.91788387298584,
+          146.8922119140625
+        ],
+        [
+          209.61167907714844,
+          2.798027515411377,
+          223.67286682128906
+        ]
+      ],
+      "texture_pages": [
+        "atlas_00.jpg",
+        "atlas_01.jpg",
+        "atlas_02.jpg",
+        "atlas_03.jpg",
+        "atlas_04.jpg",
+        "atlas_05.jpg",
+        "atlas_06.jpg",
+        "atlas_07.jpg"
+      ]
+    },
+    {
+      "file": "detail/dercy/tile_05_02_00.glb",
+      "label": "Sector 06-03 / 1",
+      "faces": 13738,
+      "bytes": 323220,
+      "bounds": [
+        [
+          249.28697204589844,
+          -15.379671096801758,
+          -76.49403381347656
+        ],
+        [
+          347.49688720703125,
+          6.5377197265625,
+          30.648784637451172
+        ]
+      ],
+      "texture_pages": [
+        "atlas_00.jpg",
+        "atlas_01.jpg",
+        "atlas_02.jpg",
+        "atlas_03.jpg",
+        "atlas_04.jpg",
+        "atlas_05.jpg",
+        "atlas_07.jpg",
+        "atlas_08.jpg"
+      ]
+    },
+    {
+      "file": "detail/dercy/tile_05_03_00.glb",
+      "label": "Sector 06-04 / 1",
+      "faces": 14528,
+      "bytes": 346012,
+      "bounds": [
+        [
+          250.4617462158203,
+          -14.39517593383789,
+          28.196922302246094
+        ],
+        [
+          323.99127197265625,
+          6.777670860290527,
+          111.08086395263672
+        ]
+      ],
+      "texture_pages": [
+        "atlas_01.jpg",
+        "atlas_02.jpg",
+        "atlas_03.jpg",
+        "atlas_04.jpg",
+        "atlas_05.jpg",
+        "atlas_06.jpg",
+        "atlas_07.jpg",
+        "atlas_08.jpg"
+      ]
+    }
+  ],
+  "tile_size_m": 120.0,
+  "method": "Original triangles and per-corner UVs; JPEG texture atlases resized to at most 4096 pixels; no geometric simplification; manually loaded spatial sectors.",
+  "source_texture_pages": 9,
+  "elapsed_s": 68.5
+}

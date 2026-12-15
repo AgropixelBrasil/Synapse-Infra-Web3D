@@ -1,0 +1,124 @@
+{
+  "site": "intelli",
+  "source_faces": 118835273,
+  "tiles": [
+    {
+      "file": "detail/intelli/sector_01.glb",
+      "label": "Industrial detail 01",
+      "faces": 336708,
+      "source_faces": 3094252,
+      "bytes": 6716732,
+      "bounds": [
+        [
+          167.48037719726562,
+          40.115699768066406,
+          20.66718864440918
+        ],
+        [
+          253.69589233398438,
+          77.06195068359375,
+          108.26428985595703
+        ]
+      ]
+    },
+    {
+      "file": "detail/intelli/sector_02.glb",
+      "label": "Industrial detail 02",
+      "faces": 325268,
+      "source_faces": 3481977,
+      "bytes": 6496024,
+      "bounds": [
+        [
+          -88.75666809082031,
+          40.5711784362793,
+          190.3239288330078
+        ],
+        [
+          -1.0581450462341309,
+          63.68571090698242,
+          277.6972961425781
+        ]
+      ]
+    },
+    {
+      "file": "detail/intelli/sector_03.glb",
+      "label": "Industrial detail 03",
+      "faces": 288054,
+      "source_faces": 2671930,
+      "bytes": 5751956,
+      "bounds": [
+        [
+          -2.20479154586792,
+          42.152381896972656,
+          -233.37867736816406
+        ],
+        [
+          85.68961334228516,
+          75.68684387207031,
+          -145.7407684326172
+        ]
+      ]
+    },
+    {
+      "file": "detail/intelli/sector_04.glb",
+      "label": "Industrial detail 04",
+      "faces": 361281,
+      "source_faces": 3159280,
+      "bytes": 7207608,
+      "bounds": [
+        [
+          -172.88328552246094,
+          36.37902069091797,
+          276.5148010253906
+        ],
+        [
+          -86.17818450927734,
+          59.69263458251953,
+          364.1183776855469
+        ]
+      ]
+    },
+    {
+      "file": "detail/intelli/sector_05.glb",
+      "label": "Industrial detail 05",
+      "faces": 295290,
+      "source_faces": 2621235,
+      "bytes": 5896244,
+      "bounds": [
+        [
+          81.8112564086914,
+          41.785987854003906,
+          -150.31459045410156
+        ],
+        [
+          169.09097290039062,
+          78.48336029052734,
+          -62.11862564086914
+        ]
+      ]
+    },
+    {
+      "file": "detail/intelli/sector_06.glb",
+      "label": "Industrial detail 06",
+      "faces": 292776,
+      "source_faces": 2661393,
+      "bytes": 5848072,
+      "bounds": [
+        [
+          251.63401794433594,
+          38.49345016479492,
+          191.11663818359375
+        ],
+        [
+          338.7951354980469,
+          65.16088104248047,
+          279.05352783203125
+        ]
+      ]
+    }
+  ],
+  "tile_size_m": 85.0,
+  "cell_m": 0.35,
+  "method": "Six selected industrial detail sectors, original mesh spatial clustering at 0.35 m; RGB vertex colors, not photo textures; not full site coverage",
+  "elapsed_s": 58.7
+}
