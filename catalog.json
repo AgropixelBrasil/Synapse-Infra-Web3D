@@ -1,0 +1,130 @@
+{
+  "title": "Synapse Infra - Technical portfolio",
+  "release": "0.6.0",
+  "prepared": "2026-12-15",
+  "sites": [
+    {
+      "id": "dercy",
+      "title": "EMEF Dercy Celia Seixas Ferrari",
+      "location": "Ribeirao Preto, Sao Paulo, Brazil",
+      "source_year": "2025",
+      "category": "Educational architecture / Project ARES",
+      "context": "School campus and vegetation documented as part of an air-quality and school greening initiative.",
+      "available_assets": "Full RGB LAS (2,513,548 points); RGB mesh overview; original triangle / UV detail sectors.",
+      "original_vertices": 3581690,
+      "original_triangles": 7154892,
+      "overview_vertices": 595926,
+      "overview_triangles": 1202596,
+      "overview_cell_m": 0.7,
+      "source_extent_m": [
+        694.9937865195354,
+        46.15288030428021,
+        660.6155186533617
+      ],
+      "orientation": "approximate ENU, centered",
+      "overview_method": "voxel vertex clustering; degenerate and duplicate triangles removed; vertex RGB, not original texture",
+      "detail_files": 39,
+      "detail_triangles": 7154892,
+      "detail_method": "Original triangles and per-corner UVs; JPEG texture atlases resized to at most 4096 pixels; no geometric simplification; manually loaded spatial sectors.",
+      "detail_atlases": 9,
+      "point_count": 2513548,
+      "point_provenance": "Original LAS, all records retained."
+    },
+    {
+      "id": "emeb",
+      "title": "EMEB Jose Luiz Parreira (Dada)",
+      "location": "Orlandia, Sao Paulo, Brazil",
+      "source_year": "2025",
+      "category": "Educational architecture / Project ARES",
+      "context": "School buildings and surrounding landscape.",
+      "available_assets": "RGB mesh overview and original triangle / UV detail sectors.",
+      "original_vertices": 2332874,
+      "original_triangles": 4660970,
+      "overview_vertices": 564898,
+      "overview_triangles": 1138493,
+      "overview_cell_m": 0.6,
+      "source_extent_m": [
+        529.2745629490065,
+        68.26113159730716,
+        574.4443516753565
+      ],
+      "orientation": "approximate ENU centered; X east Y up Z south",
+      "overview_method": "voxel vertex clustering; duplicate and degenerate faces removed; RGB vertex colors only",
+      "detail_files": 31,
+      "detail_triangles": 4660970,
+      "detail_method": "Original triangles and per-corner UVs; JPEG texture atlases resized to at most 4096 pixels; no geometric simplification; manually loaded spatial sectors.",
+      "detail_atlases": 1
+    },
+    {
+      "id": "ivas",
+      "title": "IVAS - Instituto Vincenzo A. Spedicato",
+      "location": "Orlandia, Sao Paulo, Brazil",
+      "source_year": "2025",
+      "category": "Institutional architecture / Project ARES",
+      "context": "Institutional buildings and surrounding landscape.",
+      "available_assets": "RGB mesh overview. No photographic UV texture is available in the inspected mesh archive.",
+      "original_vertices": 8185077,
+      "original_triangles": 16359332,
+      "overview_vertices": 832597,
+      "overview_triangles": 1687286,
+      "overview_cell_m": 0.45,
+      "source_extent_m": [
+        442.7669979737747,
+        35.56305925049061,
+        455.83382125121386
+      ],
+      "orientation": "approximate ENU centered; X east Y up Z south",
+      "overview_method": "voxel vertex clustering; duplicate and degenerate faces removed; RGB vertex colors only"
+    },
+    {
+      "id": "intelli",
+      "title": "Grupo Intelli",
+      "location": "Orlandia, Sao Paulo, Brazil",
+      "source_year": "2025",
+      "category": "Industrial reality capture / Project ARES",
+      "context": "Industrial complex, with a large source surface model.",
+      "available_assets": "RGB overview, sample of 2,477,063 original mesh vertices, six high-detail RGB sectors.",
+      "original_vertices": 59449511,
+      "original_triangles": 118835273,
+      "overview_vertices": 94820,
+      "overview_triangles": 200696,
+      "overview_cell_m": 3.832118292641122,
+      "source_extent_m": [
+        1023.7015336055615,
+        191.452515999778,
+        1145.602965354289
+      ],
+      "orientation": "approximate ENU centered; X east Y up Z south",
+      "overview_method": "voxel vertex clustering; duplicate and degenerate faces removed; RGB vertex colors only",
+      "detail_files": 6,
+      "detail_triangles": 1899377,
+      "detail_method": "Six selected industrial detail sectors, original mesh spatial clustering at 0.35 m; RGB vertex colors, not photo textures; not full site coverage",
+      "detail_atlases": 0,
+      "point_count": 2477063,
+      "point_provenance": "Sample of mesh vertices, not an independent survey cloud."
+    },
+    {
+      "id": "uaube",
+      "title": "CONAB - UA Uberaba",
+      "location": "Uberaba, Minas Gerais, Brazil",
+      "source_year": "2024",
+      "category": "Industrial storage infrastructure",
+      "context": "Grain storage facility (Silo Bufalo).",
+      "available_assets": "RGB mesh overview; sample of 2,027,594 original mesh vertices.",
+      "original_vertices": 8110373,
+      "original_triangles": 16213441,
+      "overview_vertices": 547640,
+      "overview_triangles": 1114366,
+      "overview_cell_m": 0.45,
+      "source_extent_m": [
+        290.86180282648616,
+        95.0951316136067,
+        268.99470468830884
+      ],
+      "orientation": "approximate ENU, centered",
+      "overview_method": "voxel vertex clustering; degenerate and duplicate triangles removed; vertex RGB, not original texture",
+      "point_count": 2027594,
+      "point_provenance": "Sample of mesh vertices, not an independent survey cloud."
+    }
+  ]
+}

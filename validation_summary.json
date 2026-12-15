@@ -1,0 +1,104 @@
+{
+  "release": "0.6.1",
+  "compression": {
+    "release": "0.6.0",
+    "models": 8,
+    "glb_count": 84,
+    "raw_bytes": 530916684,
+    "gzip_bytes": 310073890,
+    "reduction_pct": 41.6,
+    "method": "HTTP gzip transfer encoding; decompressed bytes verified identical via SHA-256; no geometry or UV loss; does not reduce decoded GPU/RAM usage."
+  },
+  "smoke_test_1": {
+    "results": [
+      {
+        "site": "dercy",
+        "status": "Ready | EMEF Dercy | HD surface mesh (vertex RGB)",
+        "load_ms": 3004,
+        "facts": "EMEF Dercy | HD surface mesh (vertex RGB)\nMesh vertices: 595,926\nTriangles: 1,202,596\nPoints: 0",
+        "canvas": true,
+        "detail_status": "Ready | Sector 01-02",
+        "detail_facts": "EMEF Dercy | HD surface mesh (vertex RGB)\nSector 01-02\nTriangles: 7,920\nDetail parts: 1\nOriginal triangles | photographic UV texture"
+      },
+      {
+        "site": "emeb",
+        "status": "Ready | EMEB Jose Luiz Parreira (Dada) | HD surface mesh",
+        "load_ms": 1677,
+        "facts": "EMEB Jose Luiz Parreira (Dada) | HD surface mesh\nMesh vertices: 564,898\nTriangles: 1,138,493\nPoints: 0",
+        "canvas": true,
+        "detail_status": "Ready | Sector 01-01",
+        "detail_facts": "EMEB Jose Luiz Parreira (Dada) | HD surface mesh\nSector 01-01\nTriangles: 35,439\nDetail parts: 1\nOriginal triangles | photographic UV texture"
+      },
+      {
+        "site": "ivas",
+        "status": "Ready | IVAS - Instituto Vincenzo A. Spedicato | HD surface mesh",
+        "load_ms": 3191,
+        "facts": "IVAS - Instituto Vincenzo A. Spedicato | HD surface mesh\nMesh vertices: 832,597\nTriangles: 1,687,286\nPoints: 0",
+        "canvas": true
+      },
+      {
+        "site": "intelli",
+        "status": "Ready | Grupo Intelli | Overview surface mesh",
+        "load_ms": 3028,
+        "facts": "Grupo Intelli | Overview surface mesh\nMesh vertices: 94,820\nTriangles: 200,696\nPoints: 0",
+        "canvas": true,
+        "detail_status": "Ready | Industrial detail 01",
+        "detail_facts": "Grupo Intelli | Overview surface mesh\nIndustrial detail 01\nTriangles: 336,708\nDetail parts: 1\nRGB surface | 0.35 m clustering"
+      },
+      {
+        "site": "uaube",
+        "status": "Ready | CONAB UAUBE | HD surface mesh",
+        "load_ms": 3126,
+        "facts": "CONAB UAUBE | HD surface mesh\nMesh vertices: 547,640\nTriangles: 1,114,366\nPoints: 0",
+        "canvas": true
+      }
+    ],
+    "errors": []
+  },
+  "smoke_test_2": {
+    "results": [
+      {
+        "site": "dercy",
+        "status": "Ready | EMEF Dercy | HD surface mesh (vertex RGB)",
+        "load_ms": 3253,
+        "facts": "EMEF Dercy | HD surface mesh (vertex RGB)\nMesh vertices: 595,926\nTriangles: 1,202,596\nPoints: 0",
+        "canvas": true,
+        "detail_status": "Ready | Sector 05-03",
+        "detail_facts": "EMEF Dercy | HD surface mesh (vertex RGB)\nSector 05-03\nTriangles: 245,796\nDetail parts: 1\nOriginal triangles | photographic UV texture"
+      },
+      {
+        "site": "emeb",
+        "status": "Ready | EMEB Jose Luiz Parreira (Dada) | HD surface mesh",
+        "load_ms": 6182,
+        "facts": "EMEB Jose Luiz Parreira (Dada) | HD surface mesh\nMesh vertices: 564,898\nTriangles: 1,138,493\nPoints: 0",
+        "canvas": true,
+        "detail_status": "Ready | Sector 02-02",
+        "detail_facts": "EMEB Jose Luiz Parreira (Dada) | HD surface mesh\nSector 02-02\nTriangles: 397,663\nDetail parts: 1\nOriginal triangles | photographic UV texture"
+      },
+      {
+        "site": "ivas",
+        "status": "Ready | IVAS - Instituto Vincenzo A. Spedicato | HD surface mesh",
+        "load_ms": 3109,
+        "facts": "IVAS - Instituto Vincenzo A. Spedicato | HD surface mesh\nMesh vertices: 832,597\nTriangles: 1,687,286\nPoints: 0",
+        "canvas": true
+      },
+      {
+        "site": "intelli",
+        "status": "Ready | Grupo Intelli | Overview surface mesh",
+        "load_ms": 4490,
+        "facts": "Grupo Intelli | Overview surface mesh\nMesh vertices: 94,820\nTriangles: 200,696\nPoints: 0",
+        "canvas": true,
+        "detail_status": "Ready | Industrial detail 04",
+        "detail_facts": "Grupo Intelli | Overview surface mesh\nIndustrial detail 04\nTriangles: 361,281\nDetail parts: 1\nRGB surface | 0.35 m clustering"
+      },
+      {
+        "site": "uaube",
+        "status": "Ready | CONAB UAUBE | HD surface mesh",
+        "load_ms": 4177,
+        "facts": "CONAB UAUBE | HD surface mesh\nMesh vertices: 547,640\nTriangles: 1,114,366\nPoints: 0",
+        "canvas": true
+      }
+    ],
+    "errors": []
+  }
+}
