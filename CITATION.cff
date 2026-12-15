@@ -1,10 +1,22 @@
 cff-version: 1.2.0
-message: "If you use this work, please cite the versioned Zenodo record (DOI reserved; pending publication)."
-doi: "10.5281/zenodo.25252196"
-repository-code: "https://github.com/AgropixelBrasil/Synapse-Infra-Web3D"
+message: "If you use this work, please cite the published Zenodo technical note."
 title: "Synapse Infra: A Reproducible Workflow for UAV Photogrammetry, Reality Capture and Web3D Dissemination"
 version: 0.6.1
+repository-code: "https://github.com/AgropixelBrasil/Synapse-Infra-Web3D"
 authors:
   - family-names: Innocentini
     given-names: Marcel
     orcid: "https://orcid.org/0009-0006-2409-0946"
+preferred-citation:
+  type: report
+  title: "Synapse Infra: A Reproducible Workflow for UAV Photogrammetry, Reality Capture and Web3D Dissemination"
+  authors:
+    - family-names: Innocentini
+      given-names: Marcel
+      orcid: "https://orcid.org/0009-0006-2409-0946"
+  doi: "10.5281/zenodo.25252196"
+  url: "https://zenodo.org/records/25252196"
+  date-published: 2026-12-15
+  version: 0.6.1
+  institution:
+    name: Zenodo

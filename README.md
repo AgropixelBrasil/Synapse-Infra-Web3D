@@ -4,7 +4,9 @@
 
 Marcel Innocentini · Agropixel · [ORCID 0009-0006-2409-0946](https://orcid.org/0009-0006-2409-0946)
 
-**Version 0.6.1 | Zenodo DOI:** [10.5281/zenodo.25252196](https://doi.org/10.5281/zenodo.25252196) (reserved; activation follows publication).
+**Version 0.6.1 | Zenodo DOI:** [10.5281/zenodo.25252196](https://doi.org/10.5281/zenodo.25252196) — published 15 December 2026.
+
+[Zenodo record](https://zenodo.org/records/25252196) | [All versions DOI: 10.5281/zenodo.25252195](https://doi.org/10.5281/zenodo.25252195).
 
 Synapse Infra demonstrates a workflow for recovering archived PLY meshes, LAS point records, coordinate transformations and photographic UV textures, then converting them to browser-ready glTF/GLB assets without rerunning the original photogrammetric reconstruction or requiring the Metashape runtime.
 
@@ -51,7 +53,7 @@ The conversion CLI accepts the inspected binary PLY archive layout and uncompres
 
 The five historical surveys cover educational and institutional architecture, industrial reality capture and grain-storage infrastructure. They illustrate methods transferable to cultural heritage digitization; they are not claimed to be designated heritage sites.
 
-This repository contains the research documentation, actual viewer source with its pinned Three.js dependency, and parameterized conversion code. The original survey archives, model GLBs, photographic atlases and institutional brand assets are excluded. The full interactive demonstration is a separate distribution; public hosting remains pending. The Zenodo DOI has been reserved; the deposit is not yet published.
+This repository contains the research documentation, actual viewer source with its pinned Three.js dependency, and parameterized conversion code. The original survey archives, model GLBs, photographic atlases and institutional brand assets are excluded. The full interactive demonstration is a separate distribution; public hosting remains pending. The scientific technical note and portfolio were published on Zenodo on 15 December 2026, version 0.6.1.
 
 The converter's real-data regression used an existing Windows/QGIS Python environment. Cross-platform and independent clean-environment testing remain pending. Clustering cell size is not survey accuracy or GSD. Sector selection is manual, not automatic distance-based LOD; industrial detail coverage is partial.
 

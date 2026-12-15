@@ -2,7 +2,7 @@
 
 Marcel Innocentini | ORCID 0009-0006-2409-0946  
 Technical note, December 2026 | version 0.6.1  
-Zenodo DOI: [10.5281/zenodo.25252196](https://doi.org/10.5281/zenodo.25252196) (reserved; activation follows publication).  
+Zenodo DOI: [10.5281/zenodo.25252196](https://doi.org/10.5281/zenodo.25252196) (published 15 December 2026).  
 Source code: https://github.com/AgropixelBrasil/Synapse-Infra-Web3D
 
 ## Abstract
@@ -41,7 +41,7 @@ A real-data regression of the parameterized conversion CLI reproduced the full D
 
 ## 5. Limitations
 
-Clustering cell size is not GSD or positional accuracy. Original reconstruction quality, absolute survey accuracy, ground control and calibration records were not independently audited. Detail selection is manual, not automatic distance-based LOD. Industrial sectors do not provide full-site detail coverage. Sites are not claimed to be designated cultural heritage objects. Public hosting, network performance and mobile testing remain pending. The source-code repository is public; the Zenodo deposit is pending publication.
+Clustering cell size is not GSD or positional accuracy. Original reconstruction quality, absolute survey accuracy, ground control and calibration records were not independently audited. Detail selection is manual, not automatic distance-based LOD. Industrial sectors do not provide full-site detail coverage. Sites are not claimed to be designated cultural heritage objects. Public hosting, network performance and mobile testing remain pending. The source-code repository is public; the scientific documentation was published on Zenodo on 15 December 2026.
 
 ## 6. Availability
 
