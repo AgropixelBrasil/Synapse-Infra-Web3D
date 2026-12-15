@@ -55,4 +55,4 @@ This repository contains the research documentation, actual viewer source with i
 
 The converter's real-data regression used an existing Windows/QGIS Python environment. Cross-platform and independent clean-environment testing remain pending. Clustering cell size is not survey accuracy or GSD. Sector selection is manual, not automatic distance-based LOD; industrial detail coverage is partial.
 
-No project-wide software license has been assigned. Third-party dependencies retain their respective licenses. See the technical note for methods and limitations.
+The scientific technical note and author-owned portfolio materials are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The original Synapse Infra software remains all rights reserved; no general software reuse license is granted. Third-party dependencies retain their respective licenses. See [documentation licensing](LICENSE-DOCUMENTATION.md) and the technical note for methods and limitations.
