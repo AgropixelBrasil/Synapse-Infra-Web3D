@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Draft citation; publication URL and DOI have not yet been assigned."
+title: "Synapse Infra: A Reproducible Workflow for UAV Photogrammetry, Reality Capture and Web3D Dissemination"
+version: 0.6.1
+authors:
+  - family-names: Innocentini
+    given-names: Marcel
+    orcid: "https://orcid.org/0009-0006-2409-0946"

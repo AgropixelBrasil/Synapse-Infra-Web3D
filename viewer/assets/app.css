@@ -1,0 +1,21 @@
+
+:root{color-scheme:dark;--green:#4AAE19;--green-logo:#5AC60B;--orange:#F45D0E;--black:#000;--white:#fff;--panel:#101010;--card:#1a1a1a;--border:#353535;--muted:#b7b7b7}
+*{box-sizing:border-box}html,body{margin:0;height:100%;background:var(--black);color:var(--white);font-family:Montserrat,Arial,sans-serif;font-size:13px}button,input{font:inherit}
+body{display:flex;flex-direction:column;height:100dvh;overflow:hidden}
+header{flex:none;display:flex;align-items:center;gap:24px;padding:10px 24px;min-height:90px;background:#000;border-bottom:2px solid var(--orange)}
+.brand-logo{height:72px;width:auto;max-width:215px;object-fit:contain;display:block}.brand-info{border-left:1px solid #444;padding-left:22px}h1{margin:0 0 5px;font-size:18px;letter-spacing:.035em;font-weight:700}small{color:var(--muted);font-size:11px;line-height:1.6}.eyebrow{color:var(--green-logo);font-size:10px;font-weight:700;letter-spacing:.14em;text-transform:uppercase}
+main{flex:1;min-height:0;display:grid;grid-template-columns:300px minmax(0,1fr)}aside{overflow-y:auto;min-height:0;background:var(--panel);padding:19px;border-right:1px solid var(--border);scrollbar-color:#444 #101010}
+h2{font-size:14px;margin:9px 0 13px;font-weight:700}h3{margin:16px 0 7px;font-size:11px;font-weight:600;letter-spacing:.04em;color:#ccc}.group{padding-bottom:8px;border-bottom:1px solid var(--border)}
+button,label.file{display:block;width:100%;text-align:left;color:#fff;background:var(--card);border:1px solid var(--border);border-radius:6px;padding:10px 12px;margin:6px 0;cursor:pointer;font-size:12px;font-weight:600;line-height:1.4;transition:border-color .15s,background .15s}
+button:hover,label.file:hover{border-color:var(--green);background:#242424}button:focus-visible,label.file:focus-within{outline:2px solid var(--orange);outline-offset:2px}
+button.active{border-color:var(--orange);border-left:4px solid var(--orange);background:#2b1b13;padding-left:9px}button#reset{border-color:var(--green);color:var(--green-logo)}input[type=range]{width:100%;accent-color:var(--green);margin:8px 0 4px}input[type=file]{position:absolute;width:1px;height:1px;opacity:0;overflow:hidden}.tools{margin-top:16px}
+#facts{padding:11px;border:1px solid var(--border);border-radius:6px;background:#080808;white-space:pre-line;line-height:1.75;color:#eee;font-size:11px;overflow-wrap:anywhere}
+#view{min-width:0;min-height:0;position:relative;overflow:hidden;background:#171717}canvas{display:block;position:absolute;inset:0;width:100%;height:100%;touch-action:none}
+#status{position:absolute;bottom:16px;left:16px;max-width:calc(100% - 32px);background:#080808e8;border:1px solid #484848;border-left:3px solid var(--green);color:#fff;padding:9px 12px;border-radius:5px;font-size:11px;pointer-events:none;z-index:2}
+.view-label{position:absolute;top:16px;right:16px;color:#ddd;background:#000a;padding:7px 10px;border-radius:4px;pointer-events:none;z-index:1;font-size:10px;letter-spacing:.08em}
+footer{flex:none;background:#000;border-top:1px solid #333;color:#aaa;padding:7px 18px;display:flex;justify-content:space-between;gap:12px;font-size:10px}.footer-accent{color:var(--green-logo);font-weight:600}
+@media(max-width:760px){header{padding:8px 12px;gap:12px;min-height:68px}.brand-logo{height:50px;max-width:135px}.brand-info{padding-left:12px}h1{font-size:14px}main{grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr) 210px}#view{grid-row:1}aside{grid-row:2;border-right:0;border-top:1px solid var(--border);padding:10px 14px}.view-label{display:none}footer{font-size:9px}}
+
+.detail-tools{margin:14px 0 0;padding:12px 0;border-top:1px solid #444;border-bottom:1px solid #444}.detail-tools[hidden]{display:none}.detail-tools h2{color:var(--green-logo)}.detail-tools p{font-size:11px;line-height:1.55;color:#ddd;margin:6px 0 10px}.detail-tools select{display:block;width:100%;margin:7px 0;background:#191919;color:white;font:inherit;border:1px solid #555;padding:8px;border-radius:5px}.detail-tools button#detail-open{border-color:var(--orange)}.detail-tools button:disabled,.detail-tools select:disabled{opacity:.5;cursor:default}
+
+.doclink{display:block;color:var(--green-logo);font-size:12px;font-weight:600;line-height:1.55;padding:8px 0}.doclink:hover{color:var(--orange)}

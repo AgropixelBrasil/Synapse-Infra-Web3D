@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Synapse Infra | 3D Reality Capture</title>
+<link rel="stylesheet" href="assets/app.css?v=6">
+<script type="importmap">{"imports":{"three":"./vendor/three/build/three.module.js","three/addons/":"./vendor/three/examples/jsm/"}}</script>
+</head><body>
+<header><img class="brand-logo" src="assets/brand/synapse-infra-dark.png" alt="Synapse Infra by Agropixel"><div class="brand-info"><div class="eyebrow">Reality capture</div><h1>3D Photogrammetry Portfolio</h1><small>Research and technical evidence | 2026</small></div></header>
+<main><aside><div class="eyebrow">Project browser</div><h2>Selected evidence</h2>
+<div class="group"><h3>EMEF Dercy | Project ARES</h3>
+<button data-model="dercy_points_full.glb">EMEF Dercy | Full RGB point cloud</button>
+<button data-model="dercy_mesh_hd.glb">EMEF Dercy | HD surface mesh (vertex RGB)</button>
+<h3>EMEB Jose Luiz Parreira (Dada)</h3><button data-model="emeb_mesh_hd.glb" title="School | Orlandia | 2025">EMEB Jose Luiz Parreira (Dada) | HD surface mesh</button>
+<h3>IVAS - Instituto Vincenzo A. Spedicato</h3><button data-model="ivas_mesh_hd.glb" title="Institutional architecture | Orlandia | 2025">IVAS - Instituto Vincenzo A. Spedicato | HD surface mesh</button>
+<h3>Grupo Intelli | Orlandia</h3><button data-model="intelli_vertices_hd.glb">Grupo Intelli | Oriented vertex sample</button><button data-model="intelli_mesh_hd.glb" title="Industrial reality capture | Orlandia | 2025">Grupo Intelli | Overview surface mesh</button>
+<h3>CONAB | UA Uberaba</h3>
+<button data-model="uaube_mesh_hd.glb">CONAB UAUBE | HD surface mesh</button>
+<button data-model="uaube_vertices_hd.glb">CONAB UAUBE | Oriented vertex sample</button></div>
+<div class="detail-tools" id="detail-tools" hidden>
+<h2>High-resolution detail</h2><p id="detail-desc"></p>
+<label for="detail-select">Spatial sector</label><select id="detail-select" aria-label="Select spatial sector"></select>
+<button id="detail-open">Load selected sector</button><button id="detail-back">Return to site overview</button>
+<small>Load one sector at a time. Double-click the overview surface to select a nearby sector.</small>
+</div><div class="tools"><h2>Viewer controls</h2><label class="file">Open local GLB<input id="file" type="file" accept=".glb"></label>
+<button id="reset">Fit / reset view</button><button id="top">Top view</button>
+<label for="point">Point size (screen pixels)</label><input id="point" type="range" min="0.75" max="5" value="1.5" step="0.25">
+<p><small>Drag to orbit | Scroll to zoom | Right-drag to pan</small></p></div>
+<div class="group"><h2>Technical documentation</h2><a class="doclink" href="documentation/index.html" target="_blank" rel="noopener">Open five project technical sheets</a></div><h2>Model information</h2><div id="facts">Select a project.</div>
+<p><small>Dercy LAS: all source points retained. UAUBE and Intelli vertex samples are derived from the original meshes, not separate survey point clouds. Overview meshes use vertex RGB. Dercy and EMEB detail sectors retain original mesh triangles and photographic UV mapping. Intelli detail sectors use finer RGB geometry. Source dates: 2024-2025.</small></p>
+</aside><section id="view" aria-label="Interactive 3D model"><div class="view-label">3D VIEWPORT | HD</div><div id="status" role="status">Loading viewer...</div></section></main>
+<footer><span class="footer-accent">AGROPIXEL | SYNAPSE INFRA</span><span>Photogrammetry and Web3D | Technical portfolio</span></footer>
+<script type="module" src="assets/app.js?v=6.1"></script></body></html>

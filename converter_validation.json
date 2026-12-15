@@ -1,0 +1,255 @@
+{
+  "test_environment": "Windows, existing QGIS Python 3.9 environment; Python DLL path set in local test launcher only",
+  "tested_commands": [
+    "las --stride 1",
+    "overview --cell 0.6",
+    "texture --tile-size 120 --max-faces 400000 --texture-size 4096"
+  ],
+  "source_las_points": 2513548,
+  "source_emeb_triangles": 4660970,
+  "emeb_overview_triangles": 1138493,
+  "emeb_detail_files": 31,
+  "comparison_files": 34,
+  "identical_files": 34,
+  "files": [
+    {
+      "asset": "dercy_points.glb",
+      "bytes": 40217700,
+      "sha256": "dba2e8084b78b9b8b6281b5057a2e80ae9bde06bc442a56afcc57b9c71c434f1",
+      "previous_sha256": "dba2e8084b78b9b8b6281b5057a2e80ae9bde06bc442a56afcc57b9c71c434f1",
+      "identical": true
+    },
+    {
+      "asset": "emeb_mesh_hd.glb",
+      "bytes": 22701356,
+      "sha256": "eb81fa325dc4759e74de71be9565a3f8fd37bedf1682b5a1da82cc2a1c464762",
+      "previous_sha256": "eb81fa325dc4759e74de71be9565a3f8fd37bedf1682b5a1da82cc2a1c464762",
+      "identical": true
+    },
+    {
+      "asset": "detail/emeb/tile_00_00_00.glb",
+      "bytes": 853092,
+      "sha256": "b07af154dc89a3a0e116d7021d275c2ccca084e8d84afef844a4f9a1ea2f3537",
+      "previous_sha256": "b07af154dc89a3a0e116d7021d275c2ccca084e8d84afef844a4f9a1ea2f3537",
+      "identical": true
+    },
+    {
+      "asset": "detail/emeb/tile_00_01_00.glb",
+      "bytes": 1648792,
+      "sha256": "95ee8f012cc0ce4e2985529cbf3062dd30587a21bdcfc836e2afc652171de0e3",
+      "previous_sha256": "95ee8f012cc0ce4e2985529cbf3062dd30587a21bdcfc836e2afc652171de0e3",
+      "identical": true
+    },
+    {
+      "asset": "detail/emeb/tile_00_02_00.glb",
+      "bytes": 1171840,
+      "sha256": "f606de08df31a009f9b9fa58da3e1555cc61c888b74df3f56f2b2dec259606fd",
+      "previous_sha256": "f606de08df31a009f9b9fa58da3e1555cc61c888b74df3f56f2b2dec259606fd",
+      "identical": true
+    },
+    {
+      "asset": "detail/emeb/tile_00_03_00.glb",
+      "bytes": 475880,
+      "sha256": "e2b977a485f1490d30420e2f0bbaa9fd1841039fc0d73f95df6083960a77b7d7",
+      "previous_sha256": "e2b977a485f1490d30420e2f0bbaa9fd1841039fc0d73f95df6083960a77b7d7",
+      "identical": true
+    },
+    {
+      "asset": "detail/emeb/tile_00_04_00.glb",
+      "bytes": 262920,
+      "sha256": "3b65cf49a3a3bee1db20701e6362725b9cc4bcf2621954116b13f02f5334bf19",
+      "previous_sha256": "3b65cf49a3a3bee1db20701e6362725b9cc4bcf2621954116b13f02f5334bf19",
+      "identical": true
+    },
+    {
+      "asset": "detail/emeb/tile_01_00_00.glb",
+      "bytes": 1067192,
+      "sha256": "f4aa0394dfd882e4a5b4218a02ea1e77e5430c5d3857ea99853562c011d1e43e",
+      "previous_sha256": "f4aa0394dfd882e4a5b4218a02ea1e77e5430c5d3857ea99853562c011d1e43e",
+      "identical": true
+    },
+    {
+      "asset": "detail/emeb/tile_01_01_00.glb",
+      "bytes": 9204712,
+      "sha256": "09a7e5b4cd062b2826e9cc4bd78a51a4dc2029458aaa055c686e6db833a58fcf",
+      "previous_sha256": "09a7e5b4cd062b2826e9cc4bd78a51a4dc2029458aaa055c686e6db833a58fcf",
+      "identical": true
+    },
+    {
+      "asset": "detail/emeb/tile_01_02_00.glb",
+      "bytes": 6314420,
+      "sha256": "7ce846ce520b3efdf628d39bd4d559538fea6488681e4ac405efb2442e2230fb",
+      "previous_sha256": "7ce846ce520b3efdf628d39bd4d559538fea6488681e4ac405efb2442e2230fb",
+      "identical": true
+    },
+    {
+      "asset": "detail/emeb/tile_01_02_01.glb",
+      "bytes": 6313380,
+      "sha256": "6442d239bf126a823e23366d7e4bb93cb0a8cbfc0da8c719fb4fdc6a5b05fecf",
+      "previous_sha256": "6442d239bf126a823e23366d7e4bb93cb0a8cbfc0da8c719fb4fdc6a5b05fecf",
+      "identical": true
+    },
+    {
+      "asset": "detail/emeb/tile_01_03_00.glb",
+      "bytes": 5196856,
+      "sha256": "82472d24a68233033f98a34b2bb0c320b32983d8dc11d68d4cabe5ddacfab033",
+      "previous_sha256": "82472d24a68233033f98a34b2bb0c320b32983d8dc11d68d4cabe5ddacfab033",
+      "identical": true
+    },
+    {
+      "asset": "detail/emeb/tile_01_04_00.glb",
+      "bytes": 917016,
+      "sha256": "f5463d7deedb7258abfbc25855c5ba5323fc813507834cb10f4477e3c6468af9",
+      "previous_sha256": "f5463d7deedb7258abfbc25855c5ba5323fc813507834cb10f4477e3c6468af9",
+      "identical": true
+    },
+    {
+      "asset": "detail/emeb/tile_02_00_00.glb",
+      "bytes": 1195360,
+      "sha256": "c64378076fb162d98804aac603981c67b334201f2acaccfa34912fe38f02dad0",
+      "previous_sha256": "c64378076fb162d98804aac603981c67b334201f2acaccfa34912fe38f02dad0",
+      "identical": true
+    },
+    {
+      "asset": "detail/emeb/tile_02_01_00.glb",
+      "bytes": 8825368,
+      "sha256": "7263ecef456318925b4613e5a8491649389035b1d3ac10ad8d47b2d899f75268",
+      "previous_sha256": "7263ecef456318925b4613e5a8491649389035b1d3ac10ad8d47b2d899f75268",
+      "identical": true
+    },
+    {
+      "asset": "detail/emeb/tile_02_01_01.glb",
+      "bytes": 8787428,
+      "sha256": "4fc47400078574c8139f080b5b00a2cfb8e4b5e03eaae53ffe9b159beb582a52",
+      "previous_sha256": "4fc47400078574c8139f080b5b00a2cfb8e4b5e03eaae53ffe9b159beb582a52",
+      "identical": true
+    },
+    {
+      "asset": "detail/emeb/tile_02_02_00.glb",
+      "bytes": 7515924,
+      "sha256": "5248e3d3c8022f2614db094985b3f5312edc2f81ecfd85abf8b1a537d3f0ebbe",
+      "previous_sha256": "5248e3d3c8022f2614db094985b3f5312edc2f81ecfd85abf8b1a537d3f0ebbe",
+      "identical": true
+    },
+    {
+      "asset": "detail/emeb/tile_02_02_01.glb",
+      "bytes": 7620668,
+      "sha256": "4729f8260a1c666b94ccc699a75527833a4bd96db40cb2296dda72230e4d63f2",
+      "previous_sha256": "4729f8260a1c666b94ccc699a75527833a4bd96db40cb2296dda72230e4d63f2",
+      "identical": true
+    },
+    {
+      "asset": "detail/emeb/tile_02_03_00.glb",
+      "bytes": 5550948,
+      "sha256": "99fbb4f12e8d29c2acf5d52fbb0d6854bde2606546357c34031352ac56cae9ab",
+      "previous_sha256": "99fbb4f12e8d29c2acf5d52fbb0d6854bde2606546357c34031352ac56cae9ab",
+      "identical": true
+    },
+    {
+      "asset": "detail/emeb/tile_02_03_01.glb",
+      "bytes": 5557984,
+      "sha256": "a89d1017ba04e668a8100a4e6a1b7d23e2230d5f499ea01d79213117a35cef9f",
+      "previous_sha256": "a89d1017ba04e668a8100a4e6a1b7d23e2230d5f499ea01d79213117a35cef9f",
+      "identical": true
+    },
+    {
+      "asset": "detail/emeb/tile_02_04_00.glb",
+      "bytes": 438788,
+      "sha256": "4ff49d3ac2735d45d7b4564595322d48ffca77d8f2c1cd54b2eb8114f701ca19",
+      "previous_sha256": "4ff49d3ac2735d45d7b4564595322d48ffca77d8f2c1cd54b2eb8114f701ca19",
+      "identical": true
+    },
+    {
+      "asset": "detail/emeb/tile_03_00_00.glb",
+      "bytes": 1181240,
+      "sha256": "adca7b8b9e56e53d36ce27d4b7699af0fd04c06d5af5048efbe80fb59a1e609e",
+      "previous_sha256": "adca7b8b9e56e53d36ce27d4b7699af0fd04c06d5af5048efbe80fb59a1e609e",
+      "identical": true
+    },
+    {
+      "asset": "detail/emeb/tile_03_01_00.glb",
+      "bytes": 4779028,
+      "sha256": "9699a103ee6ea52ee830c4a889bb45e8c4ec6f3c2b233fb4dc99f8c62f1c36c9",
+      "previous_sha256": "9699a103ee6ea52ee830c4a889bb45e8c4ec6f3c2b233fb4dc99f8c62f1c36c9",
+      "identical": true
+    },
+    {
+      "asset": "detail/emeb/tile_03_01_01.glb",
+      "bytes": 4713256,
+      "sha256": "a8eb79732a0bdccb5e3c28ceb672e2d31c8b2be60609e69d78e8e4a562692f40",
+      "previous_sha256": "a8eb79732a0bdccb5e3c28ceb672e2d31c8b2be60609e69d78e8e4a562692f40",
+      "identical": true
+    },
+    {
+      "asset": "detail/emeb/tile_03_02_00.glb",
+      "bytes": 6238748,
+      "sha256": "714f320829997b18e92e7efc3b74a38a19c7e2438c92e95b22d09cfa94f62b5c",
+      "previous_sha256": "714f320829997b18e92e7efc3b74a38a19c7e2438c92e95b22d09cfa94f62b5c",
+      "identical": true
+    },
+    {
+      "asset": "detail/emeb/tile_03_02_01.glb",
+      "bytes": 6198496,
+      "sha256": "ef3a8e7b26eaa8a9c580d1a993571f810c444297c5da59de33034d4f55db69ce",
+      "previous_sha256": "ef3a8e7b26eaa8a9c580d1a993571f810c444297c5da59de33034d4f55db69ce",
+      "identical": true
+    },
+    {
+      "asset": "detail/emeb/tile_03_03_00.glb",
+      "bytes": 4914760,
+      "sha256": "3a6b8bd06c381a7aefd226f9b7ffc444d89bdb0dda580778ae1c859ceb24a92f",
+      "previous_sha256": "3a6b8bd06c381a7aefd226f9b7ffc444d89bdb0dda580778ae1c859ceb24a92f",
+      "identical": true
+    },
+    {
+      "asset": "detail/emeb/tile_03_04_00.glb",
+      "bytes": 135596,
+      "sha256": "4fda3a6a7baeecd07e07fe1936fecef20fe92a42da7ef6764edd29ae9cfac68e",
+      "previous_sha256": "4fda3a6a7baeecd07e07fe1936fecef20fe92a42da7ef6764edd29ae9cfac68e",
+      "identical": true
+    },
+    {
+      "asset": "detail/emeb/tile_04_00_00.glb",
+      "bytes": 30936,
+      "sha256": "1986d8269d6812f386d85c8bada7e59b13e6155518fe2d0ffb8ca26f4a6c914e",
+      "previous_sha256": "1986d8269d6812f386d85c8bada7e59b13e6155518fe2d0ffb8ca26f4a6c914e",
+      "identical": true
+    },
+    {
+      "asset": "detail/emeb/tile_04_01_00.glb",
+      "bytes": 155684,
+      "sha256": "2392f8adff4bc3f89c48b3f6b5e53667f38ddc26e0d9abe60e3509a24bc7a48e",
+      "previous_sha256": "2392f8adff4bc3f89c48b3f6b5e53667f38ddc26e0d9abe60e3509a24bc7a48e",
+      "identical": true
+    },
+    {
+      "asset": "detail/emeb/tile_04_02_00.glb",
+      "bytes": 454168,
+      "sha256": "79fd476c0881e50adff7dbf5adbe923dae1ab275f1f297df09d9c97c318df147",
+      "previous_sha256": "79fd476c0881e50adff7dbf5adbe923dae1ab275f1f297df09d9c97c318df147",
+      "identical": true
+    },
+    {
+      "asset": "detail/emeb/tile_04_03_00.glb",
+      "bytes": 730960,
+      "sha256": "c0fd8b474b2b5ed1ad671abcbaf998b3415abeb70e29cc830fcdfc49f97313fc",
+      "previous_sha256": "c0fd8b474b2b5ed1ad671abcbaf998b3415abeb70e29cc830fcdfc49f97313fc",
+      "identical": true
+    },
+    {
+      "asset": "detail/emeb/tile_04_04_00.glb",
+      "bytes": 25384,
+      "sha256": "e9b15cdffde2da4ef76d5d0d577b0d9bef813b5b8be1b209c5c5a38e81ca16e4",
+      "previous_sha256": "e9b15cdffde2da4ef76d5d0d577b0d9bef813b5b8be1b209c5c5a38e81ca16e4",
+      "identical": true
+    },
+    {
+      "asset": "detail/emeb/atlas_00.jpg",
+      "bytes": 4737770,
+      "sha256": "6dcb0601189bb3fe02f340db736069f10c35c07eeda78fa4ca45b871a7df52f4",
+      "previous_sha256": "6dcb0601189bb3fe02f340db736069f10c35c07eeda78fa4ca45b871a7df52f4",
+      "identical": true
+    }
+  ],
+  "limitations": "Not yet tested in a clean Python installation or on Linux/macOS. Overview encoder uses memory proportional to source vertex count and occupied cells. Restricted PLY and LAS layouts."
+}
