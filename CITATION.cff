@@ -1,5 +1,7 @@
 cff-version: 1.2.0
-message: "Draft citation; publication URL and DOI have not yet been assigned."
+message: "If you use this work, please cite the versioned Zenodo record (DOI reserved; pending publication)."
+doi: "10.5281/zenodo.25252196"
+repository-code: "https://github.com/AgropixelBrasil/Synapse-Infra-Web3D"
 title: "Synapse Infra: A Reproducible Workflow for UAV Photogrammetry, Reality Capture and Web3D Dissemination"
 version: 0.6.1
 authors:

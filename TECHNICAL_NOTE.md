@@ -1,7 +1,9 @@
 # Synapse Infra: A Reproducible Workflow for UAV Photogrammetry, Reality Capture and Web3D Dissemination
 
 Marcel Innocentini | ORCID 0009-0006-2409-0946  
-Technical note, December 2026 | draft 0.6.1
+Technical note, December 2026 | version 0.6.1  
+Zenodo DOI: [10.5281/zenodo.25252196](https://doi.org/10.5281/zenodo.25252196) (reserved; activation follows publication).  
+Source code: https://github.com/AgropixelBrasil/Synapse-Infra-Web3D
 
 ## Abstract
 
@@ -39,8 +41,8 @@ A real-data regression of the parameterized conversion CLI reproduced the full D
 
 ## 5. Limitations
 
-Clustering cell size is not GSD or positional accuracy. Original reconstruction quality, absolute survey accuracy, ground control and calibration records were not independently audited. Detail selection is manual, not automatic distance-based LOD. Industrial sectors do not provide full-site detail coverage. Sites are not claimed to be designated cultural heritage objects. Public hosting, network performance, mobile testing, repository publication and DOI assignment are pending.
+Clustering cell size is not GSD or positional accuracy. Original reconstruction quality, absolute survey accuracy, ground control and calibration records were not independently audited. Detail selection is manual, not automatic distance-based LOD. Industrial sectors do not provide full-site detail coverage. Sites are not claimed to be designated cultural heritage objects. Public hosting, network performance and mobile testing remain pending. The source-code repository is public; the Zenodo deposit is pending publication.
 
 ## 6. Availability
 
-The local distribution includes a pinned renderer, catalog, manifests, compression hashes and deployment instructions. Repository staging separates viewer code and documentation from original surveys. Data redistribution rights and software licensing are not assigned by this draft. A parameterized conversion CLI for the inspected archive and LAS layouts is included. Real-data regression was conducted on the Dercy LAS and Dada mesh; clean-environment, cross-platform and specialized industrial sector selection tests remain pending.
+The local distribution includes a pinned renderer, catalog, manifests, compression hashes and deployment instructions. The public source-code repository separates viewer code and documentation from original surveys. No general software license or original survey redistribution rights are assigned by this note. A parameterized conversion CLI for the inspected archive and LAS layouts is included. Real-data regression was conducted on the Dercy LAS and Dada mesh; clean-environment, cross-platform and specialized industrial sector selection tests remain pending.
