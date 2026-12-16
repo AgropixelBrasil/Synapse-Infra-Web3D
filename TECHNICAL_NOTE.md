@@ -46,3 +46,8 @@ Clustering cell size is not GSD or positional accuracy. Original reconstruction 
 ## 6. Availability
 
 The local distribution includes a pinned renderer, catalog, manifests, compression hashes and deployment instructions. The public source-code repository separates viewer code and documentation from original surveys. The scientific documentation and author-owned portfolio materials are licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Original software remains all rights reserved; third-party dependencies retain their own licenses. No original survey redistribution rights are assigned by this note. A parameterized conversion CLI for the inspected archive and LAS layouts is included. Real-data regression was conducted on the Dercy LAS and Dada mesh; clean-environment, cross-platform and specialized industrial sector selection tests remain pending.
+
+
+## Post-publication deployment update (16 December 2026)
+
+The Web3D demonstration is now available at https://infra.agropixel.com.br/. The deployed distribution passed 198/198 SHA-256 integrity checks and HTTPS delivery of the representative compressed GLB was verified against its original uncompressed bytes. This update documents availability after the original Zenodo deposit; it does not change the deposited scientific record or its stated limitations.

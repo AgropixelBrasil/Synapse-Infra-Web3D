@@ -8,6 +8,8 @@ Marcel Innocentini · Agropixel · [ORCID 0009-0006-2409-0946](https://orcid.org
 
 [Zenodo record](https://zenodo.org/records/25252196) | [All versions DOI: 10.5281/zenodo.25252195](https://doi.org/10.5281/zenodo.25252195).
 
+**Live Web3D demonstration:** [infra.agropixel.com.br](https://infra.agropixel.com.br/) — public HTTPS deployment, 16 December 2026.
+
 Synapse Infra demonstrates a workflow for recovering archived PLY meshes, LAS point records, coordinate transformations and photographic UV textures, then converting them to browser-ready glTF/GLB assets without rerunning the original photogrammetric reconstruction or requiring the Metashape runtime.
 
 ## Validated results
@@ -23,6 +25,15 @@ Synapse Infra demonstrates a workflow for recovering archived PLY meshes, LAS po
 | Real-data converter regression | 34/34 byte-identical assets |
 | Local Chrome overview tests | 5/5 sites |
 | Recorded JavaScript exceptions | 0 |
+
+## Explore the five case studies
+
+- [EMEF Dercy](https://infra.agropixel.com.br/?site=dercy)
+- [EMEB José Luiz Parreira (Dada)](https://infra.agropixel.com.br/?site=emeb)
+- [IVAS](https://infra.agropixel.com.br/?site=ivas)
+- [Grupo Intelli](https://infra.agropixel.com.br/?site=intelli)
+- [CONAB — UA Uberaba](https://infra.agropixel.com.br/?site=uaube)
+- [Technical case-study catalog](https://infra.agropixel.com.br/documentation/index.html)
 
 ## Documentation
 
@@ -53,7 +64,7 @@ The conversion CLI accepts the inspected binary PLY archive layout and uncompres
 
 The five historical surveys cover educational and institutional architecture, industrial reality capture and grain-storage infrastructure. They illustrate methods transferable to cultural heritage digitization; they are not claimed to be designated heritage sites.
 
-This repository contains the research documentation, actual viewer source with its pinned Three.js dependency, and parameterized conversion code. The original survey archives, model GLBs, photographic atlases and institutional brand assets are excluded. The full interactive demonstration is a separate distribution; public hosting remains pending. The scientific technical note and portfolio were published on Zenodo on 15 December 2026, version 0.6.1.
+This repository contains the research documentation, actual viewer source with its pinned Three.js dependency, and parameterized conversion code. The original survey archives, model GLBs, photographic atlases and institutional brand assets are excluded. The full interactive demonstration is hosted separately at https://infra.agropixel.com.br/; all 198 deployment files were SHA-256 verified on the server, including 84 GLB assets and their compressed counterparts. The scientific technical note and portfolio were published on Zenodo on 15 December 2026, version 0.6.1.
 
 The converter's real-data regression used an existing Windows/QGIS Python environment. Cross-platform and independent clean-environment testing remain pending. Clustering cell size is not survey accuracy or GSD. Sector selection is manual, not automatic distance-based LOD; industrial detail coverage is partial.
 
