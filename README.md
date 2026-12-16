@@ -40,6 +40,7 @@ Synapse Infra demonstrates a workflow for recovering archived PLY meshes, LAS po
 - [Technical note](TECHNICAL_NOTE.md)
 - [Case-study catalog](catalog.json)
 - [Browser and compression validation](validation_summary.json)
+- [Public HTTPS deployment and external browser validation (16 Dec 2026)](deployment_validation.json)
 - [34-asset converter regression report](converter_validation.json)
 - [Conversion CLI and usage instructions](converter/README.md)
 - [Web3D viewer source](viewer/)

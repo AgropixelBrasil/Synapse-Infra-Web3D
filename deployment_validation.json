@@ -1,0 +1,64 @@
+{
+  "release": "0.6.1",
+  "deployment_date": "2026-12-16",
+  "public_url": "https://infra.agropixel.com.br/",
+  "zenodo_doi": "10.5281/zenodo.25252196",
+  "integrity": {
+    "files_verified": 198,
+    "files_expected": 198,
+    "glb_assets": 84,
+    "gzip_representative": {
+      "path": "dercy_mesh_hd.glb",
+      "raw_bytes": 23967048,
+      "encoded_bytes": 13096080,
+      "decoded_bytes_match": true
+    }
+  },
+  "https": {
+    "public_status": 200,
+    "http_redirect_status": 308,
+    "direct_gzip_sidecar_status": 404,
+    "certificate_issuer": "Let's Encrypt"
+  },
+  "external_desktop_chrome": {
+    "sites_passed": 5,
+    "sites_tested": 5,
+    "detail_sectors_passed": 3,
+    "javascript_exceptions": 0,
+    "results": [
+      {
+        "site": "dercy",
+        "overview_ms": 10403,
+        "detail": "01-02"
+      },
+      {
+        "site": "emeb",
+        "overview_ms": 20206,
+        "detail": "01-01"
+      },
+      {
+        "site": "ivas",
+        "overview_ms": 16085
+      },
+      {
+        "site": "intelli",
+        "overview_ms": 3265,
+        "detail": "Industrial detail 01"
+      },
+      {
+        "site": "uaube",
+        "overview_ms": 7933
+      }
+    ]
+  },
+  "existing_synapse": {
+    "http_before": 200,
+    "http_after": 200,
+    "proxy_process_restarted": false
+  },
+  "limitations": [
+    "One external desktop Chrome smoke test; timings depend on connection, caching, hardware and model size.",
+    "Representative detail sectors only; not all 76 sectors were interactively exercised.",
+    "Mobile-device testing and independent survey accuracy validation remain outstanding."
+  ]
+}
